@@ -60,4 +60,24 @@ axes[1, 1].set_xlabel("Infant Deaths per 1,000 Live Births")
 
 plt.tight_layout(rect=[0, 0, 1, 0.96])
 plt.savefig("wellness_charts.png", dpi=200)
+
+# Example: Out-of-pocket health expenditure distribution
+oop_col = "Out of pocket health expenditure"  # update if renamed in your cleaned CSV
+oop_df = df.dropna(subset=[oop_col])
+
+plt.figure(figsize=(8, 5))
+sns.histplot(oop_df[oop_col], bins=18, kde=True, color="#7570b3")
+plt.axvline(
+    oop_df[oop_col].median(),
+    color="black",
+    linestyle="--",
+    linewidth=1,
+    label=f"Median ({oop_df[oop_col].median():.1f}%)",
+)
+plt.title("Variation in Out-of-Pocket Health Expenditure Across Countries")
+plt.xlabel("Out-of-Pocket Health Expenditure (%)")
+plt.ylabel("Number of Countries")
+plt.legend()
+plt.tight_layout()
+plt.savefig("out_of_pocket_expenditure.png", dpi=200)
 plt.show()
