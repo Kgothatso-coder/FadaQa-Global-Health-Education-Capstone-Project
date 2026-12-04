@@ -1,9 +1,11 @@
+```sql
 -- 1. Which top ten countries have the highest maternal mortality ratios?
 SELECT country, maternal_mortality
 FROM clean_country_data
-WHERE maternal_mortali IS NOT NULL
+WHERE maternal_mortality IS NOT NULL
 ORDER BY maternal_mortality DESC
 LIMIT 10;
+
 
 -- 2. Which top ten countries have the lowest maternal mortality ratios?
 SELECT country, maternal_mortality
@@ -12,12 +14,14 @@ WHERE maternal_mortality IS NOT NULL
 ORDER BY maternal_mortality ASC
 LIMIT 10;
 
+
 -- 3. Which top ten countries have the highest physician availability?
 SELECT country, physicians_per_1000
 FROM clean_country_data
 WHERE physicians_per_1000 IS NOT NULL
 ORDER BY physicians_per_1000 DESC
 LIMIT 10;
+
 
 -- 4. Which top ten countries have the lowest physician availability?
 SELECT country, physicians_per_1000
@@ -26,28 +30,33 @@ WHERE physicians_per_1000 IS NOT NULL
 ORDER BY physicians_per_1000 ASC
 LIMIT 10;
 
--- 5. Is physician availability associated with life expectancy across countries?
+
+-- 5. How does physician availability compare with life expectancy across countries?
 SELECT country, physicians_per_1000, life_expectancy
 FROM clean_country_data
 WHERE physicians_per_1000 IS NOT NULL
 AND life_expectancy IS NOT NULL
 ORDER BY physicians_per_1000 DESC;
 
+
 -- 6. How does Nigeria compare with other countries in maternal mortality and physician availability?
 SELECT country, maternal_mortality, physicians_per_1000, life_expectancy
 FROM clean_country_data
 WHERE country = 'Nigeria';
 
--- 7. Is life expectancy associated with maternal mortality? 
+
+-- 7. How does life expectancy compare with maternal mortality across countries?
 SELECT country, life_expectancy, maternal_mortality
 FROM clean_country_data
 WHERE life_expectancy IS NOT NULL
 AND maternal_mortality IS NOT NULL
 ORDER BY life_expectancy DESC;
 
--- 8. Is maternal mortality associated with physician availability across all countries?
+
+-- 8. How does maternal mortality compare with physician availability across countries?
 SELECT country, maternal_mortality, physicians_per_1000
 FROM clean_country_data
 WHERE maternal_mortality IS NOT NULL
 AND physicians_per_1000 IS NOT NULL
 ORDER BY maternal_mortality DESC;
+```
