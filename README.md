@@ -32,11 +32,12 @@ Our two themes: **Global Health & Well-being** and **Education & Human Developme
 | File | What it contains |
 |---|---|
 | `README.md` | This summary |
-| `[cleaned data file]` | The cleaned dataset (195 countries, 15 columns) |
-| `[SQL file]` | SQLite queries for the health and education questions |
+| `[datasets]` | The cleaned dataset Included (195 countries, 15 columns) |
+| `[analysis` | SQLite queries for the health and education questions |
 | `[notebook file].ipynb` | Python analysis, including the correlations |
 | `[presentation file].pptx` | Final presentation |
 | `[documentation file].docx` | Data cleaning guide and data profiling report |
+| `[data visualization]` | Screenshorts
 
 ## Data preparation
 
@@ -110,4 +111,4 @@ Checks you should see:
 
 ## Dashboard
 
-![Dashboard overview](Dashboard/ALL.png)
+![Dashboard overview](Dashboard/Dashboad_image.jpeg)
