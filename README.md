@@ -111,4 +111,4 @@ Checks you should see:
 
 ## Dashboard
 
-![Dashboard overview](Dashboard/Dashboad_image.jpeg)
+![Dashboard overview](Dashboard/Dashboard_image.jpeg)
