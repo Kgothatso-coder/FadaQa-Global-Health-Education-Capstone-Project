@@ -16,7 +16,7 @@ FROM clean_country_data
 WHERE infant_mortality IS NULL;
 SELECT COUNT(*) AS missing_maternal_mortality
 FROM clean_country_data
-WHERE maternal_mortali IS NULL;
+WHERE maternal_mortality IS NULL;
 --SUM OF MISSING VALUES
 SELECT 
     COUNT(*) AS total_countries,
