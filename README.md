@@ -110,4 +110,4 @@ Checks you should see:
 
 ## Dashboard
 
-![Dasboard overview](ALL.png)
+![Dashboard overview](Dashboard/ALL.png)
